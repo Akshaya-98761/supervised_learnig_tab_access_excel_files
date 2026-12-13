@@ -32,5 +32,6 @@ An interactive **Supervised Learning** web application built with **Streamlit** 
    streamlit run supervised_app.py
 ## Screen shots
 ### supervised learning interface
-[supervised learning interface]("D:\akshaya\mini projects\Streamlit_Deploy_Steps_for_Students\screen shots\Screenshot 2026-12-13 222438.png")
+<img width="947" height="418" alt="Screenshot 2026-12-13 222438" src="https://github.com/user-attachments/assets/92d98e89-08c1-465e-a59b-077200014bb9" />
+
 
