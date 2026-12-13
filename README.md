@@ -2,7 +2,9 @@
 
 An interactive **Supervised Learning** web application built with **Streamlit** and **Python** to explore data, run machine learning models, and generate real-time predictions.
 
-🔗 Streamlit Deployment (Personal / Live App):[https://supervised--learnig-tab-access-files-t6eyuz6crncv7j4hy9dtpj.streamlit.app/](https://supervised--learnig-tab-access-files-t6eyuz6crncv7j4hy9dtpj.streamlit.app/) (Note: Hosted on streamlit free tier — initial load after 15 minutes of inactivity may take ~30–50 seconds to wake up.)
+🔗 Streamlit Deployment (Personal / Live App):[https://supervised--learnig-tab-access-files-t6eyuz6crncv7j4hy9dtpj.streamlit.app/](https://supervised--learnig-tab-access-files-t6eyuz6crncv7j4hy9dtpj.streamlit.app/) 
+
+(Note: Hosted on streamlit free tier — initial load after 15 minutes of inactivity may take ~30–50 seconds to wake up.)
 
 ## Overview
 - **Task Type:** Supervised Machine Learning (Classification / Regression)
