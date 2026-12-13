@@ -33,6 +33,7 @@ An interactive **Supervised Learning** web application built with **Streamlit** 
 ## Screen shots
 ### supervised learning tab
 <img width="947" height="418" alt="Screenshot 2026-12-13 222438" src="https://github.com/user-attachments/assets/92d98e89-08c1-465e-a59b-077200014bb9" />
+
 ### Multiple Linear Regression
 <img width="950" height="298" alt="Screenshot 2026-12-13 222656" src="https://github.com/user-attachments/assets/74e374e7-b369-47cc-9439-e92a03375fd8" />
 ### Losso Regression
