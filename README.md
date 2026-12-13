@@ -30,3 +30,7 @@ An interactive **Supervised Learning** web application built with **Streamlit** 
    pip install -r requirements.txt
 3. Launch the Streamlit application:
    streamlit run supervised_app.py
+## Screen shots
+### supervised learning interface
+[supervised learning interface](<img width="947" height="418" alt="Screenshot 2026-12-13 222438" src="https://github.com/user-attachments/assets/9efc398e-6fdd-4c4b-ad7c-d4b8f866d864" />)
+
